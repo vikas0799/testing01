@@ -1,3 +1,46 @@
+/* theme: coded by a sleepy 1st-year who discovered CSS 24 hrs ago */
+
+body {
+    background: linear-gradient(45deg, #001, #004);
+    font-family: papyrus; /* peak first-year */
+    color: white;
+    text-align: center;
+}
+
+#bigWrapper {
+    border: 1px solid cyan;
+    width: 50%;
+    margin: auto;
+    padding: 20px;
+    background-color: rgba(255,255,255,0.05);
+}
+
+/* unused selector */
+#unusedSelector {
+    color: red;
+    padding: 50px;
+    border: 10px solid green;
+}
+
+button {
+    padding: 10px;
+    margin: 10px;
+    border: 2px solid yellow;
+}
+
+#result {
+    padding: 20px;
+    color: #0f0;
+}
+
+/* useless animation */
+@keyframes nothing {
+    from { opacity: 1; }
+    to { opacity: 1; }
+}
+#animated {
+    animation: nothing 5s infinite;
+}
 * {
     margin: 0;
     padding: 0;
