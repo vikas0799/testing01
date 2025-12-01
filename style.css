@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+header{
+    background-color: green;
+    font-family: Arial, Helvetica, sans-serif;
+    color: bisque;
+}
+section{
+    background-color: blue;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+}
+.B1{
+    background-color:blueviolet;
+    border-radius: 30%;
+    color: azure;
+    height: 50px;
+    width: 80px;
+}
+.B1:hover{
+    background-color: black;
+    cursor: pointer;
+    
+}
